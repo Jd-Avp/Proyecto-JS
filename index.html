@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pizarra Futurista</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pizarra Interactiva</h1>
+
+    <div class="toolbar">
+       
+        <div class="tool-group">
+            <label>Herramienta</label>
+            <button id="pencilBtn" class="tool-btn active" data-tool="pencil">Lápiz</button>
+            <button id="rectBtn" class="tool-btn" data-tool="rectangle">Rectángulo</button>
+            <button id="circleBtn" class="tool-btn" data-tool="circle">Círculo</button>
+        </div>
+        
+        
+        <div class="tool-group">
+            <label for="colorPicker">Color</label>
+            <input type="color" id="colorPicker" value="#00aaff"> 
+            <label for="lineWidth">Grosor</label>
+            <input type="range" id="lineWidth" min="1" max="50" value="5">
+        </div>
+        
+        <div class="tool-group">
+             <button id="undoBtn">Deshacer</button>
+             <button id="redoBtn">Rehacer</button>
+             <button id="clearBtn" class="danger">Limpiar</button>
+             <button id="saveBtn" class="success">Guardar</button>
+        </div>
+    </div>
+
+    <canvas id="whiteboard"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
